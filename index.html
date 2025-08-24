@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarHub - Find Your Next Ride</title>
+  <meta name="description" content="Browse and buy cars with CarHub. Great deals, verified listings, and a smooth experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#" aria-label="CarHub home">
+        <span class="brand-mark">🚗</span>
+        <span class="brand-name">CarHub</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryMenu" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <div class="nav-links" id="primaryMenu">
+        <a href="#inventory">Inventory</a>
+        <a href="#financing">Financing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary nav-cta" href="#inventory">Browse Cars</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Find your next ride with confidence</h1>
+        <p>Hand‑picked inventory, transparent pricing, and financing made easy. Drive away happy.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#inventory">Browse Inventory</a>
+          <a class="btn btn-ghost" href="#sell">Sell Your Car</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1600&auto=format&fit=crop" alt="Sleek red sports car" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Inventory Cards -->
+  <main id="inventory" class="container section">
+    <div class="section-head">
+      <h2>Featured Inventory</h2>
+      <p>Curated deals from trusted sellers. New listings every day.</p>
+    </div>
+
+    <div class="cards" role="list">
+      <!-- Card 1 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop" alt="Black BMW sedan parked on a city street" loading="lazy">
+          <span class="badge">Certified</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2019 BMW 3 Series 330i</h3>
+          <div class="price-row">
+            <span class="price">$27,450</span>
+            <span class="price-note">$415/mo</span>
+          </div>
+          <ul class="specs">
+            <li>34,200 mi</li>
+            <li>Automatic</li>
+            <li>RWD</li>
+            <li>Gasoline</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?q=80&w=1600&auto=format&fit=crop" alt="White Tesla Model 3 on an open road" loading="lazy">
+          <span class="badge electric">EV</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2021 Tesla Model 3 Long Range</h3>
+          <div class="price-row">
+            <span class="price">$34,990</span>
+            <span class="price-note">$529/mo</span>
+          </div>
+          <ul class="specs">
+            <li>18,100 mi</li>
+            <li>Single‑speed</li>
+            <li>AWD</li>
+            <li>Electric</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1469285994282-454ceb49e63c?q=80&w=1600&auto=format&fit=crop" alt="Blue Ford F-150 pickup truck in a field" loading="lazy">
+          <span class="badge">New arrival</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2018 Ford F‑150 XLT</h3>
+          <div class="price-row">
+            <span class="price">$24,300</span>
+            <span class="price-note">$369/mo</span>
+          </div>
+          <ul class="specs">
+            <li>52,400 mi</li>
+            <li>Automatic</li>
+            <li>4WD</li>
+            <li>Gasoline</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1600&auto=format&fit=crop" alt="Red Mazda CX-5 SUV on mountain road" loading="lazy">
+          <span class="badge">Great value</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2020 Mazda CX‑5 Touring</h3>
+          <div class="price-row">
+            <span class="price">$22,900</span>
+            <span class="price-note">$349/mo</span>
+          </div>
+          <ul class="specs">
+            <li>29,800 mi</li>
+            <li>Automatic</li>
+            <li>AWD</li>
+            <li>Gasoline</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?q=80&w=1600&auto=format&fit=crop" alt="Gray Honda Civic parked" loading="lazy">
+          <span class="badge">Low miles</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2017 Honda Civic EX</h3>
+          <div class="price-row">
+            <span class="price">$15,750</span>
+            <span class="price-note">$259/mo</span>
+          </div>
+          <ul class="specs">
+            <li>22,600 mi</li>
+            <li>CVT</li>
+            <li>FWD</li>
+            <li>Gasoline</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1558980664-10eaaff2ba1c?q=80&w=1600&auto=format&fit=crop" alt="Silver Audi Q5 SUV downtown" loading="lazy">
+          <span class="badge">Popular</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2019 Audi Q5 Premium Plus</h3>
+          <div class="price-row">
+            <span class="price">$29,990</span>
+            <span class="price-note">$459/mo</span>
+          </div>
+          <ul class="specs">
+            <li>39,900 mi</li>
+            <li>Automatic</li>
+            <li>AWD</li>
+            <li>Gasoline</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 7 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1f?q=80&w=1600&auto=format&fit=crop" alt="Yellow Chevrolet Camaro" loading="lazy">
+          <span class="badge">Sport</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2016 Chevrolet Camaro 2LT</h3>
+          <div class="price-row">
+            <span class="price">$19,800</span>
+            <span class="price-note">$319/mo</span>
+          </div>
+          <ul class="specs">
+            <li>48,300 mi</li>
+            <li>Manual</li>
+            <li>RWD</li>
+            <li>Gasoline</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 8 -->
+      <article class="card" role="listitem">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90d5?q=80&w=1600&auto=format&fit=crop" alt="Green Jeep Wrangler off-road" loading="lazy">
+          <span class="badge">Adventure</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">2015 Jeep Wrangler Sport</h3>
+          <div class="price-row">
+            <span class="price">$17,650</span>
+            <span class="price-note">$289/mo</span>
+          </div>
+          <ul class="specs">
+            <li>67,200 mi</li>
+            <li>Manual</li>
+            <li>4WD</li>
+            <li>Gasoline</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#">View details</a>
+            <a class="btn btn-ghost" href="#">Save</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Financing/CTA -->
+  <section id="financing" class="cta section">
+    <div class="container cta-inner">
+      <h2>Flexible financing that fits your budget</h2>
+      <p>Get pre‑qualified in minutes with no impact to your credit score.</p>
+      <a class="btn btn-primary" href="#">Get pre‑qualified</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#" aria-label="CarHub home">
+          <span class="brand-mark">🚗</span>
+          <span class="brand-name">CarHub</span>
+        </a>
+        <p>Your trusted partner for buying and selling cars.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer">
+        <div class="col">
+          <h4>Shop</h4>
+          <a href="#inventory">Inventory</a>
+          <a href="#financing">Financing</a>
+          <a href="#sell">Sell your car</a>
+        </div>
+        <div class="col">
+          <h4>Company</h4>
+          <a href="#about">About</a>
+          <a href="#careers">Careers</a>
+          <a href="#press">Press</a>
+        </div>
+        <div class="col">
+          <h4>Support</h4>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+          <a href="#terms">Terms</a>
+        </div>
+      </nav>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Twitter" class="icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8.29 20c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.36-.01-.53A8.35 8.35 0 0 0 22 5.92a8.19 8.19 0 0 1-2.36.65 4.12 4.12 0 0 0 1.8-2.27 8.24 8.24 0 0 1-2.61 1 4.11 4.11 0 0 0-7 3.75A11.67 11.67 0 0 1 3.15 4.7a4.11 4.11 0 0 0 1.27 5.49 4.08 4.08 0 0 1-1.86-.51v.05a4.11 4.11 0 0 0 3.3 4.03 4.13 4.13 0 0 1-1.85.07 4.12 4.12 0 0 0 3.84 2.85A8.24 8.24 0 0 1 2 18.57a11.62 11.62 0 0 0 6.29 1.84"></path></svg>
+        </a>
+        <a href="#" aria-label="Facebook" class="icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.2V12h2.2V9.8c0-2.2 1.3-3.4 3.3-3.4.96 0 1.96.17 1.96.17v2.15h-1.1c-1.08 0-1.42.67-1.42 1.36V12h2.42l-.39 2.9h-2.03v7A10 10 0 0 0 22 12"></path></svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zM18 6.2a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"></path></svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> CarHub. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
